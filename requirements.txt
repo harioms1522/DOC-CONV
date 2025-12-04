@@ -1,0 +1,8 @@
+langchain 
+langchain-google-genai 
+python-dotenv
+ipykernel
+langgraph
+langchain_openai
+pypdf
+langgraph-checkpoint-sqlite
